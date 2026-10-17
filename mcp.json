@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "platformdtc": {
+      "url": "https://api.platformdtc.com/mcp"
+    }
+  }
+}

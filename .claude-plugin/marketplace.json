@@ -1,0 +1,17 @@
+{
+  "name": "platformdtc",
+  "description": "PlatformDTC for Claude Code: run your store from your AI.",
+  "owner": {
+    "name": "PlatformDTC",
+    "url": "https://platformdtc.com"
+  },
+  "plugins": [
+    {
+      "name": "platformdtc",
+      "source": "./",
+      "description": "Run your real PlatformDTC store from your AI: products, orders, customers, support, email and SMS, ads, analytics and your storefront theme. Signs in with your PlatformDTC account; anything that spends money or messages customers waits for your OK.",
+      "category": "ecommerce",
+      "tags": ["ecommerce", "store", "mcp", "shopify-alternative"]
+    }
+  ]
+}

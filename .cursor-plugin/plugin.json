@@ -1,0 +1,14 @@
+{
+  "name": "platformdtc",
+  "displayName": "PlatformDTC",
+  "version": "1.0.0",
+  "description": "Run your real PlatformDTC store from your AI: products, orders, customers, support, email and SMS, ads, analytics and your storefront theme. Signs in with your PlatformDTC account; anything that spends money or messages customers waits for your OK.",
+  "author": {
+    "name": "PlatformDTC"
+  },
+  "homepage": "https://docs.platformdtc.com/agents/connect-your-own-agent",
+  "repository": "https://github.com/PSA-Team-source/platformdtc-agent-plugin",
+  "license": "MIT",
+  "keywords": ["ecommerce", "store", "orders", "products", "marketing", "ads", "analytics", "mcp", "shopify-alternative"],
+  "logo": "assets/icon.png"
+}
