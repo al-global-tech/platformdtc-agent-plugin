@@ -13,7 +13,7 @@ ChatGPT. Ask in plain words and it does the work in your store.
 
 No plan fee and no setup fee: 2.9% + $0.30 per card sale, plus 1.5% for cards issued in
 another country, 1% for a different currency and 0.5% on subscription orders. A $25 order costs $1.03, $50 costs $1.75,
-$200 costs $6.10. Shopify Basic is the same 2.9% + $0.30 plus a $25 monthly plan. Full rates:
+$200 costs $6.10. Shopify Basic is the same 2.9% + $0.30 plus a plan fee on top ($39 a month in the US, $29 billed yearly; $25/$19 in some markets). Full rates:
 https://platformdtc.com/pricing
 
 This plugin adds two things to your AI:
