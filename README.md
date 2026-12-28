@@ -11,6 +11,11 @@ ChatGPT. Ask in plain words and it does the work in your store.
 - **Numbers**: sales, profit, ads and subscriptions, the same as your Analytics.
 - **Your storefront**: edit and preview your theme, pages, menus and blog.
 
+No plan fee and no setup fee: 2.9% + $0.30 per card sale, plus 1.5% for cards issued in
+another country, 1% for a different currency and 0.5% on subscription orders. A $25 order costs $1.03, $50 costs $1.75,
+$200 costs $6.10. Shopify Basic is the same 2.9% + $0.30 plus a $25 monthly plan. Full rates:
+https://platformdtc.com/pricing
+
 This plugin adds two things to your AI:
 
 1. **The PlatformDTC connection** (`https://api.platformdtc.com/mcp`). Your AI signs in with your
