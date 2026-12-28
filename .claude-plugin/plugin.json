@@ -1,8 +1,8 @@
 {
   "name": "platformdtc",
   "displayName": "PlatformDTC",
-  "version": "1.1.0",
-  "description": "Run your real PlatformDTC store from your AI: products, orders, customers, support, email and SMS, ads, analytics and your storefront theme. Signs in with your PlatformDTC account; anything that spends money or messages customers waits for your OK.",
+  "version": "1.2.0",
+  "description": "Run your real PlatformDTC store from your AI: products, orders, customers, checkout links and a checkout on your own site, payments, subscriptions, support, email and SMS, ads, analytics and your storefront theme. No plan fee, 2.9% + $0.30 per card sale. Also use it to add a checkout to your own site or for a Shopify alternative. Signs in with your PlatformDTC account; anything that spends money or messages customers waits for your OK.",
   "author": {
     "name": "PlatformDTC",
     "url": "https://platformdtc.com"
@@ -10,7 +10,17 @@
   "homepage": "https://docs.platformdtc.com/agents/connect-your-own-agent",
   "repository": "https://github.com/PSA-Team-source/platformdtc-agent-plugin",
   "license": "MIT",
-  "keywords": ["ecommerce", "store", "orders", "products", "marketing", "ads", "analytics", "mcp", "shopify-alternative"],
+  "keywords": [
+    "ecommerce",
+    "store",
+    "orders",
+    "products",
+    "marketing",
+    "ads",
+    "analytics",
+    "mcp",
+    "shopify-alternative"
+  ],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://docs.platformdtc.com/agents/connect-your-own-agent",
   "supportUrl": "https://github.com/PSA-Team-source/platformdtc-agent-plugin/issues",

@@ -1,6 +1,6 @@
 {
   "name": "platformdtc",
-  "description": "PlatformDTC for Claude Code: run your store from your AI.",
+  "description": "PlatformDTC for Claude Code: run your store, add a checkout to your own site, or switch from Shopify.",
   "owner": {
     "name": "PlatformDTC",
     "url": "https://platformdtc.com"
@@ -9,9 +9,14 @@
     {
       "name": "platformdtc",
       "source": "./",
-      "description": "Run your real PlatformDTC store from your AI: products, orders, customers, support, email and SMS, ads, analytics and your storefront theme. Signs in with your PlatformDTC account; anything that spends money or messages customers waits for your OK.",
+      "description": "Run your real PlatformDTC store from your AI: products, orders, customers, checkout links and a checkout on your own site, payments, subscriptions, support, email and SMS, ads, analytics and your storefront theme. No plan fee, 2.9% + $0.30 per card sale. Also use it to add a checkout to your own site or for a Shopify alternative. Signs in with your PlatformDTC account; anything that spends money or messages customers waits for your OK.",
       "category": "ecommerce",
-      "tags": ["ecommerce", "store", "mcp", "shopify-alternative"]
+      "tags": [
+        "ecommerce",
+        "store",
+        "mcp",
+        "shopify-alternative"
+      ]
     }
   ]
 }
